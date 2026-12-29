@@ -1,4 +1,6 @@
 # QuotaMint x402
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-quotamint-x402-b788d07a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-quotamint-x402-b788d07a)
+
 
 Zero-DB Ed25519-signed API capability keys (`QM1.<payload>.<sig>`), stateless edge rate-limit & LLM USD budget metering, Unkey/Stigg/Lago TCO calculator & 10-rule API metering CI gate via Base USDC x402 (`$0.002-$0.003`), Streamable HTTP MCP, and zero-network CLI.
 
