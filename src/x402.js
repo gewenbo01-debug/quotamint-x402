@@ -121,10 +121,23 @@ export function buildPaymentRequiredBody({
           properties: {
             input: {
               type: "object",
-              properties: inputSchemaProps,
-              required: requiredParams.length > 0 ? [method === "GET" ? "queryParams" : "body"] : [],
+              properties: {
+                type: { type: "string", const: "http" },
+                method: { type: "string", const: method },
+                ...inputSchemaProps,
+              },
+              required: ["method", method === "GET" ? "queryParams" : "body"],
+            },
+            output: {
+              type: "object",
+              properties: {
+                type: { type: "string", const: "json" },
+                example: { type: "object" },
+              },
+              required: ["type"],
             },
           },
+          required: ["input", "output"],
         },
       },
     },
