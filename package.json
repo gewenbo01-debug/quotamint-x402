@@ -1,0 +1,32 @@
+{
+  "name": "quotamint-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB Ed25519-signed API capability keys (QM1), stateless edge rate-limit & LLM USD budget metering, Unkey/Stigg/Lago TCO calculator & 10-rule API metering CI gate via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "quotamint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "api-keys",
+    "rate-limiting",
+    "usage-metering",
+    "llm-budget",
+    "ed25519",
+    "unkey-alternative",
+    "stigg-alternative",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

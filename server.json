@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/quotamint-x402",
+  "description": "Zero-DB Ed25519 API capability keys, LLM USD budget metering, Unkey/Stigg TCO & 10-rule lint.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/quotamint-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quotamint.psyverse.fun/mcp"
+    }
+  ]
+}
